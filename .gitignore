@@ -1,0 +1,37 @@
+# Compiled C/C++ files
+*.o
+*.so
+*.a
+*.out
+*.exe
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build/benchmark outputs
+benchmark.log
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
