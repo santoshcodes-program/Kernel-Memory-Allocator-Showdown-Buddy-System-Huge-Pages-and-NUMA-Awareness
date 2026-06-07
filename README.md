@@ -135,14 +135,3 @@ The benchmarking suite includes:
 - Long-lived vs. short-lived object patterns
 - NUMA-sensitive workloads
 
-## Author Information
-
-**Year**: 2026
-
-## License
-
-This project is provided for educational and research purposes.
-
----
-
-For detailed implementation notes and experimental results, refer to the individual component READMEs.
